@@ -1,0 +1,8 @@
+{
+  "name": "lecture-transcript",
+  "description": "Process academic lecture transcripts: correct speech-to-text errors, structure with headings, and create study summaries.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Lars De Richter"
+  }
+}
